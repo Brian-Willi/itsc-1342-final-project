@@ -1,0 +1,7 @@
+PS C:\Users\brian\Desktop\ITSC 1342\Final\code>  c:; cd 'c:\Users\brian\Desktop\ITSC 1342\Final\code'; C:\Users\brian\AppData\Local\Python\pythoncore-3.15-64\python.exe c:\Users\brian\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher 56627 -- 'C:\Users\brian\Desktop\ITSC 1342\Final\code\solution.py'  
+Analyst Badge ID : 100510909
+Compromised User : m_vance
+Event Reference  : EVT-8492
+Exfiltrated Key  : EXFIL_KEY_99X (Date: 2026-14-18)
+FINAL SHA256 FLAG: 658cdbe20bcca2d322215fe6b4db5a288785a28dd501b53508e2a84ead52ed28
+PS C:\Users\brian\Desktop\ITSC 1342\Final\code> 
